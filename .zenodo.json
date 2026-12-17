@@ -1,0 +1,55 @@
+{
+  "title": "Risk-Controlled Applicability Set Retrieval (RCASR) for Regulation-Grounded Construction-Site Visual Screening — code, data and research artifacts (ARGus)",
+  "description": "Code and evaluation artifacts accompanying the published Buildings article (2026, 16(22), 4502; DOI: 10.3390/buildings16224502), \"Risk-Controlled Applicability Set Retrieval for Regulation-Grounded Construction-Site Visual Screening\". The contributions are an applicability-aware provision selector, site-grouped matched-width evaluation and failure analysis traced from evidence to selection. The dataset contains 1,000 construction-site images for non-commercial academic research. The repository also provides 40 demonstration files. Reviewers checked each image and blurred selected faces, brand markings and identifying text. Direct commercial enquiries to China Construction Third Engineering Bureau (Shenzhen) Co., Ltd., the image owner and first affiliation in the paper. The company-authorized first author, Fangjie Wu, arranges the image release. The maintainer uploads files on his behalf. Existing per-image licences remain in effect (see data/image_pool/manifest.csv and docs/LICENSING.md). Commercial use of CC BY-NC files requires separate written company permission. Benchmark labels retain CC BY 4.0. Software and rule representation use Apache-2.0. RCASR combines a retrieval prior with visual-atom posteriors to select applicable provisions. The primary evaluation uses 346 images from 48 sites within the frozen labelled benchmark. Labels cover 42 provisions and are not exhaustive. Raw records, site identities, robot frames and gated third-party data are not redistributed. The width-two arm was specified after primary results and a retrieval diagnostic but before width-two end-to-end scoring; revision H1-H8 analyses are post hoc. Robot records demonstrate feasibility, not independent field accuracy. Repository guides explain contribution boundaries, funding/involvement, licences, snapshots, model-free tests and score reproduction.",
+  "version": "v2.5.0",
+  "upload_type": "software",
+  "license": "Apache-2.0",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Wu, Fangjie",
+      "affiliation": "China Construction Third Engineering Bureau (Shenzhen) Co., Ltd."
+    },
+    {
+      "name": "Jiang, Xingpeng",
+      "affiliation": "School of Computer Science and Technology, Harbin Institute of Technology (Shenzhen)",
+      "orcid": "0009-0008-1578-3403"
+    },
+    {
+      "name": "Zhang, Wenlong",
+      "affiliation": "China Construction Third Engineering Bureau (Shenzhen) Co., Ltd."
+    },
+    {
+      "name": "Wang, Boran",
+      "affiliation": "International Research Institute for Artificial Intelligence, Harbin Institute of Technology (Shenzhen)",
+      "orcid": "0009-0007-9224-2697"
+    },
+    {
+      "name": "Gong, Jie",
+      "affiliation": "China Construction Third Engineering Bureau (Shenzhen) Co., Ltd."
+    }
+  ],
+  "keywords": [
+    "construction safety",
+    "regulation compliance",
+    "vision-language models",
+    "retrieval-augmented generation",
+    "set-valued prediction",
+    "conformal risk control",
+    "site inspection",
+    "false alarms"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Trilives/argus",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.3390/buildings16224502",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    }
+  ],
+  "publication_date": "2026-12-17"
+}

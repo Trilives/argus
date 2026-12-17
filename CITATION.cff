@@ -1,0 +1,74 @@
+cff-version: 1.2.0
+message: "Please cite the published article below and the accompanying software/data archive."
+title: >-
+  Risk-Controlled Applicability Set Retrieval (RCASR) for Regulation-Grounded
+  Construction-Site Visual Screening
+  — code, data, frozen configurations, analysis plans and aggregate results (ARGus)
+abstract: >-
+  Code and evaluation artifacts for Risk-Controlled Applicability Set Retrieval
+  (RCASR). Screening a site photograph against a regulation library first requires
+  deciding which provisions apply. RCASR frames this as set prediction under
+  asymmetric miss/exposure cost: it re-weights a retrieval prior by the probability
+  that each provision's compiled subject and state conditions hold, computed from
+  token-level posteriors over 131 rule-agnostic visual atoms with abstention, and
+  selects a set at a target mean width or under conformal risk control. Includes the
+  frozen runtime configurations, analysis plans, SHA-256 input
+  snapshots and the aggregate results behind every table, together with the
+  ARGus screening framework.
+  The dataset contains 1,000 construction-site images for non-commercial academic
+  research. Direct commercial enquiries to China Construction Third Engineering
+  Bureau (Shenzhen) Co., Ltd., the image owner and first affiliation in the paper.
+  Existing per-image licences in data/image_pool/manifest.csv remain in effect.
+  See docs/LICENSING.md for image terms. Benchmark labels retain CC BY 4.0.
+  Code and rule representation use Apache-2.0.
+  Primary analyses, later comparisons and post-hoc revision analyses are indexed separately.
+license: Apache-2.0
+repository-code: "https://github.com/Trilives/argus"
+doi: "10.5281/zenodo.21535053"
+version: "2.5.0"
+date-released: 2026-12-17
+authors:
+  - given-names: "Fangjie"
+    family-names: "Wu"
+    affiliation: "China Construction Third Engineering Bureau (Shenzhen) Co., Ltd., Shenzhen, China"
+  - given-names: "Xingpeng"
+    family-names: "Jiang"
+    affiliation: "School of Computer Science and Technology, Harbin Institute of Technology (Shenzhen), Shenzhen, China"
+    orcid: "https://orcid.org/0009-0008-1578-3403"
+  - given-names: "Wenlong"
+    family-names: "Zhang"
+    affiliation: "China Construction Third Engineering Bureau (Shenzhen) Co., Ltd., Shenzhen, China"
+  - given-names: "Boran"
+    family-names: "Wang"
+    affiliation: "International Research Institute for Artificial Intelligence, Harbin Institute of Technology (Shenzhen), Shenzhen, China"
+    orcid: "https://orcid.org/0009-0007-9224-2697"
+  - given-names: "Jie"
+    family-names: "Gong"
+    affiliation: "China Construction Third Engineering Bureau (Shenzhen) Co., Ltd., Shenzhen, China"
+preferred-citation:
+  type: article
+  title: >-
+    Risk-Controlled Applicability Set Retrieval for Regulation-Grounded
+    Construction-Site Visual Screening
+  authors:
+    - given-names: "Fangjie"
+      family-names: "Wu"
+    - given-names: "Xingpeng"
+      family-names: "Jiang"
+    - given-names: "Wenlong"
+      family-names: "Zhang"
+    - given-names: "Boran"
+      family-names: "Wang"
+    - given-names: "Jie"
+      family-names: "Gong"
+  year: 2026
+  journal: "Buildings"
+  volume: "16"
+  issue: "22"
+  start: "4502"
+  doi: "10.3390/buildings16224502"
+  url: "https://www.mdpi.com/2075-5309/16/22/4502"
+  date-published: 2026-11-11
+  notes: >-
+    F. Wu and X. Jiang contributed equally and are joint first authors;
+    B. Wang is the corresponding author.

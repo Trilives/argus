@@ -1,0 +1,21 @@
+ARGus — Regulation-Grounded Visual Compliance Screening of Construction Sites
+Copyright 2026 Fangjie Wu, Xingpeng Jiang, Wenlong Zhang, Boran Wang and Jie Gong
+
+The source code and rule representation use Apache-2.0 (see LICENSE).
+China Construction Third Engineering Bureau (Shenzhen) Co., Ltd. owns the
+source photographs. Please use images only for non-commercial academic
+research and direct commercial enquiries to the company. The repository
+maintainer uploads copies on behalf of the first author.
+
+Existing image grants remain in effect. See data/image_pool/manifest.csv
+for each dataset file, data/gold_images/LICENSE and data/research_images/LICENSE
+for image notices, and docs/LICENSING.md for commercial permission requests.
+Demonstration photographs retain Apache-2.0. Benchmark labels retain CC BY 4.0.
+
+The rule library (data/rules/rules_en.json) encodes construction-safety
+requirements as paraphrased English summaries derived from national, industry,
+and Shenzhen local standards, plus engineering- and accident-report-derived
+rules. The Apache-2.0 license covers this repository's code and data
+representation; it does not assert rights over the underlying regulatory
+standards themselves, which remain the property of their issuing bodies. No
+verbatim standard document is redistributed here. See docs/LICENSING.md.
